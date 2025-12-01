@@ -5,7 +5,7 @@
 # Welcome to OpenAgentics
 
 Agentic OpenSource from Paul Levy.  
-Collaborate here and on [LinkedIn](https://www.linkedin.com/in/pauljlevy).
+Collaborate here and on [LinkedIn](https://www.linkedin.com/in/artificialchat
 
 ## 🚀 Featured Projects
 
